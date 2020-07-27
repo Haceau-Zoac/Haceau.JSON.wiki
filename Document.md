@@ -37,7 +37,7 @@ T \<变量名> = (T)\<使用Parser方法>;
 * 使用Haceau.JSON：
 
         ReadJSON readJSON = new ReadJSON();
-        Dictionary\<string, object> obj = readJSON("{\\"Array\\": [\\"字符串\\", false], \\"number\\": 123, \\"double\\": 999.888, \\"dgfsrfe\\": null}");
+        Dictionary<string, object> obj = readJSON("{\\"Array\\": [\\"字符串\\", false], \\"number\\": 123, \\"double\\": 999.888, \\"dgfsrfe\\": null}");
         Console.WriteLine("{");
         Console.WriteLine("\t\"Array\": [");
         Console.WriteLine($"\t\t\"{((List<object>)obj["Array"])[0]}\",");
